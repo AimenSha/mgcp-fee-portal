@@ -55,6 +55,15 @@ export interface SemesterFee {
   due: number;
 }
 
+export type PaymentRecordPaymentMethod = typeof PaymentRecordPaymentMethod[keyof typeof PaymentRecordPaymentMethod];
+
+
+export const PaymentRecordPaymentMethod = {
+  UPI: 'UPI',
+  CARD: 'CARD',
+  NOT_RECORDED: 'NOT RECORDED',
+} as const;
+
 export interface PaymentRecord {
   amount: number;
   date: string;
@@ -62,6 +71,7 @@ export interface PaymentRecord {
   semester: number;
   status: string;
   transactionId: string;
+  paymentMethod?: PaymentRecordPaymentMethod;
 }
 
 export interface Student {
@@ -183,9 +193,18 @@ export interface DashboardSummary {
   demoPaymentsCount: number;
 }
 
+export type DemoPaymentInputPaymentMethod = typeof DemoPaymentInputPaymentMethod[keyof typeof DemoPaymentInputPaymentMethod];
+
+
+export const DemoPaymentInputPaymentMethod = {
+  UPI: 'UPI',
+  CARD: 'CARD',
+} as const;
+
 export interface DemoPaymentInput {
   /** @exclusiveMinimum 0 */
   amount: number;
+  paymentMethod: DemoPaymentInputPaymentMethod;
 }
 
 export interface ReceiptItem {
@@ -201,6 +220,15 @@ export const ReceiptStatus = {
   DEMO_PAID: 'DEMO PAID',
 } as const;
 
+export type ReceiptPaymentMethod = typeof ReceiptPaymentMethod[keyof typeof ReceiptPaymentMethod];
+
+
+export const ReceiptPaymentMethod = {
+  UPI: 'UPI',
+  CARD: 'CARD',
+  NOT_RECORDED: 'NOT RECORDED',
+} as const;
+
 export interface Receipt {
   receiptId: string;
   transactionId: string;
@@ -211,6 +239,7 @@ export interface Receipt {
   amount: number;
   date: string;
   status: ReceiptStatus;
+  paymentMethod: ReceiptPaymentMethod;
   demoOnly: boolean;
   items: ReceiptItem[];
   totalRupees: number;

@@ -5,8 +5,10 @@
  * Student fee portal API for Mar Gregorios College of Arts and Science.
  * OpenAPI spec version: 0.1.0
  */
+import type { DemoPaymentInputPaymentMethod } from './demoPaymentInputPaymentMethod';
 
 export interface DemoPaymentInput {
   /** @exclusiveMinimum 0 */
   amount: number;
+  paymentMethod: DemoPaymentInputPaymentMethod;
 }

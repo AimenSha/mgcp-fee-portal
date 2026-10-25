@@ -11,6 +11,7 @@ export const receiptsTable = pgTable("demo_receipts", {
   course: text("course").notNull(),
   semester: integer("semester").notNull(),
   amount: integer("amount").notNull(),
+  paymentMethod: text("payment_method").notNull().default("NOT RECORDED"),
   status: text("status").notNull().default("DEMO PAID"),
   demoOnly: text("demo_only").notNull().default("true"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),

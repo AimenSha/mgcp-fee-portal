@@ -346,6 +346,9 @@ components:
         semester: { type: integer }
         status: { type: string }
         transactionId: { type: string }
+        paymentMethod:
+          type: string
+          enum: [UPI, CARD, NOT RECORDED]
       required: [amount, date, receiptId, semester, status, transactionId]
     Student:
       type: object
@@ -506,7 +509,10 @@ components:
         amount:
           type: number
           exclusiveMinimum: 0
-      required: [amount]
+        paymentMethod:
+          type: string
+          enum: [UPI, CARD]
+      required: [amount, paymentMethod]
     ReceiptItem:
       type: object
       properties:
@@ -528,6 +534,9 @@ components:
         status:
           type: string
           enum: ["DEMO PAID"]
+        paymentMethod:
+          type: string
+          enum: [UPI, CARD, NOT RECORDED]
         demoOnly: { type: boolean }
         items:
           type: array
@@ -545,6 +554,7 @@ components:
         - amount
         - date
         - status
+        - paymentMethod
         - demoOnly
         - items
         - totalRupees

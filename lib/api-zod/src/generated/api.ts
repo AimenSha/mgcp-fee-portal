@@ -106,7 +106,8 @@ export const GetMyStudentRecordResponse = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 }))
 })
 
@@ -170,7 +171,8 @@ export const GetAdminStudentsResponseItem = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 }))
 })
 export const GetAdminStudentsResponse = zod.array(GetAdminStudentsResponseItem)
@@ -219,7 +221,8 @@ export const CreateAdminStudentBody = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 })).optional()
 })
 
@@ -262,7 +265,8 @@ export const CreateAdminStudentResponse = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 }))
 })
 
@@ -314,7 +318,8 @@ export const ImportAdminStudentsBody = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 })).optional()
 })).min(1)
 })
@@ -373,7 +378,8 @@ export const GetAdminStudentResponse = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 }))
 })
 
@@ -425,7 +431,8 @@ export const UpdateAdminStudentBody = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 })).optional()
 })
 
@@ -468,7 +475,8 @@ export const UpdateAdminStudentResponse = zod.object({
   "receiptId": zod.string(),
   "semester": zod.number().int(),
   "status": zod.string(),
-  "transactionId": zod.string()
+  "transactionId": zod.string(),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']).optional()
 }))
 })
 
@@ -493,7 +501,8 @@ export const simulateFeePaymentBodyAmountExclusiveMin = 0;
 
 
 export const SimulateFeePaymentBody = zod.object({
-  "amount": zod.number().gt(simulateFeePaymentBodyAmountExclusiveMin)
+  "amount": zod.number().gt(simulateFeePaymentBodyAmountExclusiveMin),
+  "paymentMethod": zod.enum(['UPI', 'CARD'])
 })
 
 export const SimulateFeePaymentResponse = zod.object({
@@ -506,6 +515,7 @@ export const SimulateFeePaymentResponse = zod.object({
   "amount": zod.number(),
   "date": zod.string(),
   "status": zod.enum(['DEMO PAID']),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']),
   "demoOnly": zod.boolean(),
   "items": zod.array(zod.object({
   "label": zod.string(),
@@ -530,6 +540,7 @@ export const GetMyReceiptsResponseItem = zod.object({
   "amount": zod.number(),
   "date": zod.string(),
   "status": zod.enum(['DEMO PAID']),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']),
   "demoOnly": zod.boolean(),
   "items": zod.array(zod.object({
   "label": zod.string(),
@@ -555,6 +566,7 @@ export const GetAdminReceiptsResponseItem = zod.object({
   "amount": zod.number(),
   "date": zod.string(),
   "status": zod.enum(['DEMO PAID']),
+  "paymentMethod": zod.enum(['UPI', 'CARD', 'NOT RECORDED']),
   "demoOnly": zod.boolean(),
   "items": zod.array(zod.object({
   "label": zod.string(),

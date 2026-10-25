@@ -6,6 +6,7 @@
  * OpenAPI spec version: 0.1.0
  */
 import type { ReceiptItem } from './receiptItem';
+import type { ReceiptPaymentMethod } from './receiptPaymentMethod';
 import type { ReceiptStatus } from './receiptStatus';
 
 export interface Receipt {
@@ -18,6 +19,7 @@ export interface Receipt {
   amount: number;
   date: string;
   status: ReceiptStatus;
+  paymentMethod: ReceiptPaymentMethod;
   demoOnly: boolean;
   items: ReceiptItem[];
   totalRupees: number;

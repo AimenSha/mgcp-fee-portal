@@ -277,6 +277,7 @@ function receiptFromRow(
     amount: row.amount,
     date: row.createdAt.toISOString(),
     status: "DEMO PAID",
+    paymentMethod: normalizePaymentMethod(row.paymentMethod),
     demoOnly: true,
     items: [{ label: `Semester Fee — Semester ${row.semester}`, rupees: row.amount, paise: 0 }],
     totalRupees: row.amount,
@@ -301,6 +302,7 @@ function receiptFromHistory(
     amount,
     date: payment.date,
     status: "DEMO PAID",
+    paymentMethod: normalizePaymentMethod(payment.paymentMethod),
     demoOnly: true,
     items: [{ label: `Semester Fee — Semester ${payment.semester}`, rupees, paise }],
     totalRupees: rupees,
@@ -310,6 +312,12 @@ function receiptFromHistory(
 
 function getErrorMessage(error: unknown): string {
   return error instanceof Error ? error.message : "Unexpected server error";
+}
+
+function normalizePaymentMethod(
+  value: string | undefined,
+): ReceiptResponse["paymentMethod"] {
+  return value === "UPI" || value === "CARD" ? value : "NOT RECORDED";
 }
 
 function studentInputRow(
@@ -703,6 +711,7 @@ router.post("/student/payments/simulate", async (req, res): Promise<void> => {
             semester: student.currentSemester,
             status: "DEMO PAID",
             transactionId,
+            paymentMethod: parsed.data.paymentMethod,
           },
         ],
       };
@@ -720,6 +729,7 @@ router.post("/student/payments/simulate", async (req, res): Promise<void> => {
           course: student.course,
           semester: student.currentSemester,
           amount,
+          paymentMethod: parsed.data.paymentMethod,
           status: "DEMO PAID",
           demoOnly: "true",
           createdAt: now,

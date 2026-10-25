@@ -5,6 +5,7 @@
  * Student fee portal API for Mar Gregorios College of Arts and Science.
  * OpenAPI spec version: 0.1.0
  */
+import type { PaymentRecordPaymentMethod } from './paymentRecordPaymentMethod';
 
 export interface PaymentRecord {
   amount: number;
@@ -13,4 +14,5 @@ export interface PaymentRecord {
   semester: number;
   status: string;
   transactionId: string;
+  paymentMethod?: PaymentRecordPaymentMethod;
 }
