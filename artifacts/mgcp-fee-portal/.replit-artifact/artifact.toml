@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "MGCP Fee Portal"
+description = "A student and administrator fee portal for Mar Gregorios College of Arts and Science, Punnapra. Students can review semester and course fees, make clearly simulated demo payments, and download receipt-style acknowledgements; administrators can manage students, fees, profiles, and JSON imports."
+version = "1.0.0"
+id = "artifacts/mgcp-fee-portal"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21295
+
+[services.development]
+run = "pnpm --filter @workspace/mgcp-fee-portal run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mgcp-fee-portal", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/mgcp-fee-portal/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21295"
+BASE_PATH = "/"
