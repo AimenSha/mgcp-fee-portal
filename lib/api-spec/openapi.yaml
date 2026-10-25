@@ -1,22 +1,22 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Student fee portal API for Mar Gregorios College of Arts and Science.
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
-    description: Health operations
+  - name: auth
+  - name: students
+  - name: payments
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,13 +24,529 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+  /auth/student:
+    post:
+      operationId: studentLogin
+      tags: [auth]
+      summary: Sign in as a student
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StudentLoginInput"
+      responses:
+        "200":
+          description: Signed in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Session"
+        "401":
+          description: Invalid credentials
+  /auth/admin:
+    post:
+      operationId: adminLogin
+      tags: [auth]
+      summary: Sign in as the administrator
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AdminLoginInput"
+      responses:
+        "200":
+          description: Signed in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Session"
+        "401":
+          description: Invalid credentials
+  /auth/me:
+    get:
+      operationId: getSession
+      tags: [auth]
+      summary: Get the current signed-in user
+      responses:
+        "200":
+          description: Current session
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Session"
+        "401":
+          description: Not signed in
+  /auth/logout:
+    post:
+      operationId: logout
+      tags: [auth]
+      summary: Sign out
+      responses:
+        "200":
+          description: Signed out
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiMessage"
+  /student/me:
+    get:
+      operationId: getMyStudentRecord
+      tags: [students]
+      summary: Get the current student's profile and fee record
+      responses:
+        "200":
+          description: Student record
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Student"
+        "401":
+          description: Student sign-in required
+  /admin/dashboard:
+    get:
+      operationId: getAdminDashboard
+      tags: [students]
+      summary: Get summary totals for the administrator
+      responses:
+        "200":
+          description: Dashboard summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DashboardSummary"
+  /admin/students:
+    get:
+      operationId: getAdminStudents
+      tags: [students]
+      summary: Search student records
+      parameters:
+        - in: query
+          name: search
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Student records
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Student"
+    post:
+      operationId: createAdminStudent
+      tags: [students]
+      summary: Add a student
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StudentInput"
+      responses:
+        "201":
+          description: Created student
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Student"
+        "409":
+          description: Student ID already exists
+  /admin/students/import:
+    post:
+      operationId: importAdminStudents
+      tags: [students]
+      summary: Import or update students from a JSON file
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StudentImportInput"
+      responses:
+        "200":
+          description: Import result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StudentImportResult"
+  /admin/students/{studentId}:
+    get:
+      operationId: getAdminStudent
+      tags: [students]
+      summary: Get a student record
+      parameters:
+        - in: path
+          name: studentId
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Student record
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Student"
+        "404":
+          description: Student not found
+    patch:
+      operationId: updateAdminStudent
+      tags: [students]
+      summary: Edit a student and their fee details
+      parameters:
+        - in: path
+          name: studentId
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StudentUpdate"
+      responses:
+        "200":
+          description: Updated student
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Student"
+        "404":
+          description: Student not found
+    delete:
+      operationId: deleteAdminStudent
+      tags: [students]
+      summary: Remove a student record
+      parameters:
+        - in: path
+          name: studentId
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Student removed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiMessage"
+  /student/payments/simulate:
+    post:
+      operationId: simulateFeePayment
+      tags: [payments]
+      summary: Record a demo payment without charging money
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DemoPaymentInput"
+      responses:
+        "201":
+          description: Demo receipt
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Receipt"
+  /student/receipts:
+    get:
+      operationId: getMyReceipts
+      tags: [payments]
+      summary: List receipts for the signed-in student
+      responses:
+        "200":
+          description: Student receipts
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Receipt"
+  /admin/receipts:
+    get:
+      operationId: getAdminReceipts
+      tags: [payments]
+      summary: List all student receipts
+      responses:
+        "200":
+          description: All receipts
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Receipt"
 components:
   schemas:
     HealthStatus:
       type: object
+      properties: { status: { type: string } }
+      required: [status]
+    ApiMessage:
+      type: object
+      properties: { message: { type: string } }
+      required: [message]
+    StudentLoginInput:
+      type: object
       properties:
+        studentId: { type: string }
+        password: { type: string }
+      required: [studentId, password]
+    AdminLoginInput:
+      type: object
+      properties:
+        adminId: { type: string }
+        password: { type: string }
+      required: [adminId, password]
+    Session:
+      type: object
+      properties:
+        role:
+          type: string
+          enum: [student, admin]
+        studentId: { type: ["string", "null"] }
+        displayName: { type: string }
+      required: [role, studentId, displayName]
+    FeeSummary:
+      type: object
+      properties:
+        totalCourseFee: { type: number }
+        totalPaid: { type: number }
+        outstandingBalance: { type: number }
+        currentSemester: { type: integer }
+        currentSemesterFee: { type: number }
+        currentSemesterPaid: { type: number }
+        currentSemesterDue: { type: number }
+      required:
+        - totalCourseFee
+        - totalPaid
+        - outstandingBalance
+        - currentSemester
+        - currentSemesterFee
+        - currentSemesterPaid
+        - currentSemesterDue
+    SemesterFee:
+      type: object
+      properties:
+        semester: { type: integer }
+        fee: { type: number }
+        paid: { type: number }
+        due: { type: number }
+      required: [semester, fee, paid, due]
+    PaymentRecord:
+      type: object
+      properties:
+        amount: { type: number }
+        date: { type: string }
+        receiptId: { type: string }
+        semester: { type: integer }
+        status: { type: string }
+        transactionId: { type: string }
+      required: [amount, date, receiptId, semester, status, transactionId]
+    Student:
+      type: object
+      properties:
+        studentId: { type: string }
+        username: { type: string }
+        fullName: { type: string }
+        dateOfBirth: { type: ["string", "null"] }
+        gender: { type: ["string", "null"] }
+        address: { type: ["string", "null"] }
+        email: { type: ["string", "null"] }
+        fatherName: { type: ["string", "null"] }
+        motherName: { type: ["string", "null"] }
+        parentContact: { type: ["string", "null"] }
+        phone: { type: ["string", "null"] }
+        course: { type: string }
+        admissionYear: { type: integer }
+        courseDurationYears: { type: integer }
+        currentSemester: { type: integer }
+        profilePhoto: { type: ["string", "null"] }
+        subjects:
+          type: array
+          items: { type: string }
+        semesterFees:
+          type: array
+          items:
+            $ref: "#/components/schemas/SemesterFee"
+        fees:
+          $ref: "#/components/schemas/FeeSummary"
+        paymentHistory:
+          type: array
+          items:
+            $ref: "#/components/schemas/PaymentRecord"
+      required:
+        - studentId
+        - username
+        - fullName
+        - dateOfBirth
+        - gender
+        - address
+        - email
+        - fatherName
+        - motherName
+        - parentContact
+        - phone
+        - course
+        - admissionYear
+        - courseDurationYears
+        - currentSemester
+        - profilePhoto
+        - subjects
+        - semesterFees
+        - fees
+        - paymentHistory
+    StudentInput:
+      type: object
+      properties:
+        studentId: { type: string }
+        username: { type: string }
+        password: { type: string }
+        fullName: { type: string }
+        dateOfBirth: { type: ["string", "null"] }
+        gender: { type: ["string", "null"] }
+        address: { type: ["string", "null"] }
+        email: { type: ["string", "null"] }
+        fatherName: { type: ["string", "null"] }
+        motherName: { type: ["string", "null"] }
+        parentContact: { type: ["string", "null"] }
+        phone: { type: ["string", "null"] }
+        course: { type: string }
+        admissionYear: { type: integer }
+        courseDurationYears: { type: integer }
+        currentSemester: { type: integer }
+        profilePhoto: { type: ["string", "null"] }
+        subjects:
+          type: array
+          items: { type: string }
+        semesterFees:
+          type: array
+          items:
+            $ref: "#/components/schemas/SemesterFee"
+        fees:
+          $ref: "#/components/schemas/FeeSummary"
+        paymentHistory:
+          type: array
+          items:
+            $ref: "#/components/schemas/PaymentRecord"
+      required: [studentId, username, password, fullName, course]
+    StudentUpdate:
+      type: object
+      properties:
+        studentId: { type: string }
+        username: { type: string }
+        password: { type: string }
+        fullName: { type: string }
+        dateOfBirth: { type: ["string", "null"] }
+        gender: { type: ["string", "null"] }
+        address: { type: ["string", "null"] }
+        email: { type: ["string", "null"] }
+        fatherName: { type: ["string", "null"] }
+        motherName: { type: ["string", "null"] }
+        parentContact: { type: ["string", "null"] }
+        phone: { type: ["string", "null"] }
+        course: { type: string }
+        admissionYear: { type: integer }
+        courseDurationYears: { type: integer }
+        currentSemester: { type: integer }
+        profilePhoto: { type: ["string", "null"] }
+        subjects:
+          type: array
+          items: { type: string }
+        semesterFees:
+          type: array
+          items:
+            $ref: "#/components/schemas/SemesterFee"
+        fees:
+          $ref: "#/components/schemas/FeeSummary"
+        paymentHistory:
+          type: array
+          items:
+            $ref: "#/components/schemas/PaymentRecord"
+    StudentImportInput:
+      type: object
+      properties:
+        students:
+          type: array
+          minItems: 1
+          items:
+            $ref: "#/components/schemas/StudentInput"
+      required: [students]
+    StudentImportResult:
+      type: object
+      properties:
+        imported: { type: integer }
+        updated: { type: integer }
+        skipped: { type: integer }
+        message: { type: string }
+      required: [imported, updated, skipped, message]
+    DashboardSummary:
+      type: object
+      properties:
+        studentCount: { type: integer }
+        courseCount: { type: integer }
+        totalCourseFees: { type: number }
+        collectedFees: { type: number }
+        outstandingFees: { type: number }
+        demoPaymentsCount: { type: integer }
+      required:
+        - studentCount
+        - courseCount
+        - totalCourseFees
+        - collectedFees
+        - outstandingFees
+        - demoPaymentsCount
+    DemoPaymentInput:
+      type: object
+      properties:
+        amount:
+          type: number
+          exclusiveMinimum: 0
+      required: [amount]
+    ReceiptItem:
+      type: object
+      properties:
+        label: { type: string }
+        rupees: { type: integer }
+        paise: { type: integer }
+      required: [label, rupees, paise]
+    Receipt:
+      type: object
+      properties:
+        receiptId: { type: string }
+        transactionId: { type: string }
+        studentId: { type: string }
+        studentName: { type: string }
+        course: { type: string }
+        semester: { type: integer }
+        amount: { type: number }
+        date: { type: string }
         status:
           type: string
+          enum: ["DEMO PAID"]
+        demoOnly: { type: boolean }
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/ReceiptItem"
+        totalRupees: { type: integer }
+        totalPaise: { type: integer }
       required:
+        - receiptId
+        - transactionId
+        - studentId
+        - studentName
+        - course
+        - semester
+        - amount
+        - date
         - status
+        - demoOnly
+        - items
+        - totalRupees
+        - totalPaise
 

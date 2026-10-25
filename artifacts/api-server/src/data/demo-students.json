@@ -1,0 +1,1206 @@
+[
+  {
+    "course": "BCA",
+    "currentSemester": 3,
+    "fullName": "Arjun Nair",
+    "passwordHash": "scrypt$FXNXzEPihY3ZLtosVZq-Mw$mw4nj-SBgEW6gWrOYZMyDNXEIP-3hDYGbHLsHbNw0eUW3UjPbDZ7V34VYkFyYP0qiwSDhGKHa4WupA4k5pXFzA",
+    "record": {
+      "address": "Demo House, Punnapra, Alappuzha, Kerala",
+      "admissionYear": 2025,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2007-05-14",
+      "email": "mg2026001@example.com",
+      "fatherName": "Suresh Nair",
+      "fees": {
+        "currentSemester": 3,
+        "currentSemesterDue": 12000,
+        "currentSemesterFee": 30000,
+        "currentSemesterPaid": 18000,
+        "outstandingBalance": 162000,
+        "totalCourseFee": 240000,
+        "totalPaid": 78000
+      },
+      "gender": "Male",
+      "motherName": "Latha Nair",
+      "parentContact": "DEMO-PARENT-001",
+      "paymentHistory": [
+        {
+          "amount": 30000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0001",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0001"
+        },
+        {
+          "amount": 30000,
+          "date": "2025-11-15",
+          "receiptId": "DEMO-RCP-0002",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0002"
+        },
+        {
+          "amount": 18000,
+          "date": "2026-09-15",
+          "receiptId": "DEMO-RCP-0003",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0003"
+        }
+      ],
+      "phone": "DEMO-PHONE-001",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 30000,
+          "paid": 30000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 30000,
+          "paid": 30000,
+          "semester": 2
+        },
+        {
+          "due": 12000,
+          "fee": 30000,
+          "paid": 18000,
+          "semester": 3
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 4
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 5
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Problem Solving Using C",
+        "Data Structures",
+        "Database Management Systems",
+        "Web Development",
+        "Mathematics",
+        "Business Communication",
+        "Computer Networks"
+      ]
+    },
+    "studentId": "MG2026001",
+    "username": "MG2026001"
+  },
+  {
+    "course": "BBA",
+    "currentSemester": 1,
+    "fullName": "Ananya Menon",
+    "passwordHash": "scrypt$zpNN01qqwk8XGZMmlAUwrg$wSM1YN-dwsevV4n7D4uGlyRucHc08m9kmvxr3uT2YrPwT8STkQozRYDnlM7YBwj_-jGx6vw02KoVdTCcPq1BAw",
+    "record": {
+      "address": "Demo House, Ambalappuzha, Alappuzha, Kerala",
+      "admissionYear": 2026,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2007-08-22",
+      "email": "mg2026002@example.com",
+      "fatherName": "Rajeev Menon",
+      "fees": {
+        "currentSemester": 1,
+        "currentSemesterDue": 15000,
+        "currentSemesterFee": 25000,
+        "currentSemesterPaid": 10000,
+        "outstandingBalance": 190000,
+        "totalCourseFee": 200000,
+        "totalPaid": 10000
+      },
+      "gender": "Female",
+      "motherName": "Deepa Menon",
+      "parentContact": "DEMO-PARENT-002",
+      "paymentHistory": [
+        {
+          "amount": 5000,
+          "date": "2026-06-10",
+          "receiptId": "DEMO-RCP-0004",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0004"
+        },
+        {
+          "amount": 5000,
+          "date": "2026-08-10",
+          "receiptId": "DEMO-RCP-0005",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0005"
+        }
+      ],
+      "phone": "DEMO-PHONE-002",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 15000,
+          "fee": 25000,
+          "paid": 10000,
+          "semester": 1
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 2
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 3
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 4
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 5
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Principles of Management",
+        "Financial Accounting",
+        "Business Communication",
+        "Business Economics",
+        "Business Mathematics"
+      ]
+    },
+    "studentId": "MG2026002",
+    "username": "MG2026002"
+  },
+  {
+    "course": "BCA",
+    "currentSemester": 5,
+    "fullName": "Adithyan S",
+    "passwordHash": "scrypt$5IMhfdH-BPXjrFD5mAB_TQ$6DQMIo99Jc1q3ZUPGhLI9d7X-e77ButysdlN0h5pV-ioyF9eTrLU_auCpIrKET36zRMbt8HKNEwRyTuzwHCLzw",
+    "record": {
+      "address": "Demo House, Kalavoor, Alappuzha, Kerala",
+      "admissionYear": 2024,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2006-02-09",
+      "email": "mg2026003@example.com",
+      "fatherName": "Soman S",
+      "fees": {
+        "currentSemester": 5,
+        "currentSemesterDue": 10000,
+        "currentSemesterFee": 30000,
+        "currentSemesterPaid": 20000,
+        "outstandingBalance": 100000,
+        "totalCourseFee": 240000,
+        "totalPaid": 140000
+      },
+      "gender": "Male",
+      "motherName": "Bindhu S",
+      "parentContact": "DEMO-PARENT-003",
+      "paymentHistory": [
+        {
+          "amount": 30000,
+          "date": "2024-06-10",
+          "receiptId": "DEMO-RCP-0006",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0006"
+        },
+        {
+          "amount": 30000,
+          "date": "2024-11-10",
+          "receiptId": "DEMO-RCP-0007",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0007"
+        },
+        {
+          "amount": 30000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0008",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0008"
+        },
+        {
+          "amount": 30000,
+          "date": "2025-11-10",
+          "receiptId": "DEMO-RCP-0009",
+          "semester": 4,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0009"
+        },
+        {
+          "amount": 20000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0010",
+          "semester": 5,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0010"
+        }
+      ],
+      "phone": "DEMO-PHONE-003",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 30000,
+          "paid": 30000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 30000,
+          "paid": 30000,
+          "semester": 2
+        },
+        {
+          "due": 0,
+          "fee": 30000,
+          "paid": 30000,
+          "semester": 3
+        },
+        {
+          "due": 0,
+          "fee": 30000,
+          "paid": 30000,
+          "semester": 4
+        },
+        {
+          "due": 10000,
+          "fee": 30000,
+          "paid": 20000,
+          "semester": 5
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Operating Systems",
+        "Software Engineering",
+        "Computer Networks",
+        "Web Application Development",
+        "Database Management Systems"
+      ]
+    },
+    "studentId": "MG2026003",
+    "username": "MG2026003"
+  },
+  {
+    "course": "B.Com",
+    "currentSemester": 3,
+    "fullName": "Diya Thomas",
+    "passwordHash": "scrypt$XK98OZoIuVGQvYoWuve2ig$lwQmsdwe0yz42DTADj89rM-jtxWNzhwO514BhyDx_GgGjH1IXnr-hyzahP4Xz7_seURVGqTri3Ewnqz1m2SYAQ",
+    "record": {
+      "address": "Demo House, Alappuzha Town, Kerala",
+      "admissionYear": 2025,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2007-11-17",
+      "email": "mg2026004@example.com",
+      "fatherName": "Thomas Joseph",
+      "fees": {
+        "currentSemester": 3,
+        "currentSemesterDue": 8000,
+        "currentSemesterFee": 20000,
+        "currentSemesterPaid": 12000,
+        "outstandingBalance": 108000,
+        "totalCourseFee": 160000,
+        "totalPaid": 52000
+      },
+      "gender": "Female",
+      "motherName": "Mary Thomas",
+      "parentContact": "DEMO-PARENT-004",
+      "paymentHistory": [
+        {
+          "amount": 20000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0011",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0011"
+        },
+        {
+          "amount": 20000,
+          "date": "2025-11-10",
+          "receiptId": "DEMO-RCP-0012",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0012"
+        },
+        {
+          "amount": 12000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0013",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0013"
+        }
+      ],
+      "phone": "DEMO-PHONE-004",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 20000,
+          "paid": 20000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 20000,
+          "paid": 20000,
+          "semester": 2
+        },
+        {
+          "due": 8000,
+          "fee": 20000,
+          "paid": 12000,
+          "semester": 3
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 4
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 5
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Financial Accounting",
+        "Business Economics",
+        "Business Law",
+        "Corporate Accounting",
+        "Business Statistics"
+      ]
+    },
+    "studentId": "MG2026004",
+    "username": "MG2026004"
+  },
+  {
+    "course": "B.Sc Computer Science",
+    "currentSemester": 7,
+    "fullName": "Nikhil Raj",
+    "passwordHash": "scrypt$Yb0XJVD1mt5sv7raWNB1Lw$cKbyKnEOuzdWIfkLPnWojxrAPAUdIsUGdgWIGiW-rB2sTo1GrAVQf5PIRt1CHBvkWsb6BJillbrktHglvkhuRg",
+    "record": {
+      "address": "Demo House, Cherthala, Alappuzha, Kerala",
+      "admissionYear": 2023,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2005-04-03",
+      "email": "mg2026005@example.com",
+      "fatherName": "Rajan Raj",
+      "fees": {
+        "currentSemester": 7,
+        "currentSemesterDue": 10000,
+        "currentSemesterFee": 35000,
+        "currentSemesterPaid": 25000,
+        "outstandingBalance": 45000,
+        "totalCourseFee": 280000,
+        "totalPaid": 235000
+      },
+      "gender": "Male",
+      "motherName": "Sheela Raj",
+      "parentContact": "DEMO-PARENT-005",
+      "paymentHistory": [
+        {
+          "amount": 35000,
+          "date": "2023-06-10",
+          "receiptId": "DEMO-RCP-0014",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0014"
+        },
+        {
+          "amount": 35000,
+          "date": "2023-11-10",
+          "receiptId": "DEMO-RCP-0015",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0015"
+        },
+        {
+          "amount": 35000,
+          "date": "2024-06-10",
+          "receiptId": "DEMO-RCP-0016",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0016"
+        },
+        {
+          "amount": 35000,
+          "date": "2024-11-10",
+          "receiptId": "DEMO-RCP-0017",
+          "semester": 4,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0017"
+        },
+        {
+          "amount": 35000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0018",
+          "semester": 5,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0018"
+        },
+        {
+          "amount": 35000,
+          "date": "2025-11-10",
+          "receiptId": "DEMO-RCP-0019",
+          "semester": 6,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0019"
+        },
+        {
+          "amount": 25000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0020",
+          "semester": 7,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0020"
+        }
+      ],
+      "phone": "DEMO-PHONE-005",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 2
+        },
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 3
+        },
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 4
+        },
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 5
+        },
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 6
+        },
+        {
+          "due": 10000,
+          "fee": 35000,
+          "paid": 25000,
+          "semester": 7
+        },
+        {
+          "due": 35000,
+          "fee": 35000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Operating Systems",
+        "Artificial Intelligence",
+        "Software Engineering",
+        "Computer Networks",
+        "Project Work"
+      ]
+    },
+    "studentId": "MG2026005",
+    "username": "MG2026005"
+  },
+  {
+    "course": "BBA",
+    "currentSemester": 3,
+    "fullName": "Meera Krishnan",
+    "passwordHash": "scrypt$POZJ2N41xFBaZ_7dyad7Cw$NRG-5BsEzfGUvqQsQX-eHt_W0pmn2LbcTycznrPE7kxx8yJO-knrw3llNL9YEMi7ly6OyuPUvv5w8AABTV-KCw",
+    "record": {
+      "address": "Demo House, Punnapra North, Alappuzha, Kerala",
+      "admissionYear": 2025,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2007-01-28",
+      "email": "mg2026006@example.com",
+      "fatherName": "Krishnan K",
+      "fees": {
+        "currentSemester": 3,
+        "currentSemesterDue": 10000,
+        "currentSemesterFee": 25000,
+        "currentSemesterPaid": 15000,
+        "outstandingBalance": 160000,
+        "totalCourseFee": 200000,
+        "totalPaid": 40000
+      },
+      "gender": "Female",
+      "motherName": "Anitha K",
+      "parentContact": "DEMO-PARENT-006",
+      "paymentHistory": [
+        {
+          "amount": 25000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0021",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0021"
+        },
+        {
+          "amount": 15000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0022",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0022"
+        }
+      ],
+      "phone": "DEMO-PHONE-006",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 1
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 2
+        },
+        {
+          "due": 10000,
+          "fee": 25000,
+          "paid": 15000,
+          "semester": 3
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 4
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 5
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Marketing Management",
+        "Financial Accounting",
+        "Organizational Behaviour",
+        "Business Statistics",
+        "Business Communication"
+      ]
+    },
+    "studentId": "MG2026006",
+    "username": "MG2026006"
+  },
+  {
+    "course": "BCA",
+    "currentSemester": 1,
+    "fullName": "Rahul Babu",
+    "passwordHash": "scrypt$X_8mvdh-5LGhayJRsaCU2A$6K7f-H0QNx5mRr6gNBijK0upTCYRzBHhdzonzftq0TgcDYg8Dl7QNjgmss3Rdo9Rcl5_MNp9r_DKEJkrAMI-gw",
+    "record": {
+      "address": "Demo House, Thottappally, Alappuzha, Kerala",
+      "admissionYear": 2026,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2008-09-19",
+      "email": "mg2026007@example.com",
+      "fatherName": "Babu P",
+      "fees": {
+        "currentSemester": 1,
+        "currentSemesterDue": 5000,
+        "currentSemesterFee": 30000,
+        "currentSemesterPaid": 25000,
+        "outstandingBalance": 215000,
+        "totalCourseFee": 240000,
+        "totalPaid": 25000
+      },
+      "gender": "Male",
+      "motherName": "Mini Babu",
+      "parentContact": "DEMO-PARENT-007",
+      "paymentHistory": [
+        {
+          "amount": 10000,
+          "date": "2026-06-10",
+          "receiptId": "DEMO-RCP-0023",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0023"
+        },
+        {
+          "amount": 15000,
+          "date": "2026-08-10",
+          "receiptId": "DEMO-RCP-0024",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0024"
+        }
+      ],
+      "phone": "DEMO-PHONE-007",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 5000,
+          "fee": 30000,
+          "paid": 25000,
+          "semester": 1
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 2
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 3
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 4
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 5
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 30000,
+          "fee": 30000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Problem Solving Using C",
+        "Computer Fundamentals",
+        "Mathematics",
+        "English",
+        "Hindi"
+      ]
+    },
+    "studentId": "MG2026007",
+    "username": "MG2026007"
+  },
+  {
+    "course": "B.Com",
+    "currentSemester": 5,
+    "fullName": "Neha Joseph",
+    "passwordHash": "scrypt$EEeyeJ8C6kZjgbYVFvENWA$VtOqw6oKZNZlmublO19u0UTIkhDFO3fceqK5zSMOlJTRa1MMWSVERrZMQPCrGLCiLc1UtxYSYOp-Vi6dhp56MA",
+    "record": {
+      "address": "Demo House, Kalavoor, Alappuzha, Kerala",
+      "admissionYear": 2024,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2006-12-06",
+      "email": "mg2026008@example.com",
+      "fatherName": "Joseph Mathew",
+      "fees": {
+        "currentSemester": 5,
+        "currentSemesterDue": 15000,
+        "currentSemesterFee": 20000,
+        "currentSemesterPaid": 5000,
+        "outstandingBalance": 75000,
+        "totalCourseFee": 160000,
+        "totalPaid": 85000
+      },
+      "gender": "Female",
+      "motherName": "Susan Joseph",
+      "parentContact": "DEMO-PARENT-008",
+      "paymentHistory": [
+        {
+          "amount": 20000,
+          "date": "2024-06-10",
+          "receiptId": "DEMO-RCP-0025",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0025"
+        },
+        {
+          "amount": 20000,
+          "date": "2024-11-10",
+          "receiptId": "DEMO-RCP-0026",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0026"
+        },
+        {
+          "amount": 20000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0027",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0027"
+        },
+        {
+          "amount": 20000,
+          "date": "2025-11-10",
+          "receiptId": "DEMO-RCP-0028",
+          "semester": 4,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0028"
+        },
+        {
+          "amount": 5000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0029",
+          "semester": 5,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0029"
+        }
+      ],
+      "phone": "DEMO-PHONE-008",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 20000,
+          "paid": 20000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 20000,
+          "paid": 20000,
+          "semester": 2
+        },
+        {
+          "due": 0,
+          "fee": 20000,
+          "paid": 20000,
+          "semester": 3
+        },
+        {
+          "due": 0,
+          "fee": 20000,
+          "paid": 20000,
+          "semester": 4
+        },
+        {
+          "due": 15000,
+          "fee": 20000,
+          "paid": 5000,
+          "semester": 5
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 20000,
+          "fee": 20000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Corporate Accounting",
+        "Business Law",
+        "Banking and Insurance",
+        "Business Statistics",
+        "Marketing Management"
+      ]
+    },
+    "studentId": "MG2026008",
+    "username": "MG2026008"
+  },
+  {
+    "course": "B.Sc Computer Science",
+    "currentSemester": 3,
+    "fullName": "Farhan K",
+    "passwordHash": "scrypt$zkJAThf9uFNX7X1b2Cd4jQ$3wcTgqEuA7Xy5wG0f1rDO6a0VorXtBC47wrG_UeSaXUODclPLAp2HyOP0Xc5tDIc2rn1gkuUuAJzST0z-iFazA",
+    "record": {
+      "address": "Demo House, Ambalappuzha, Alappuzha, Kerala",
+      "admissionYear": 2025,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2007-07-11",
+      "email": "mg2026009@example.com",
+      "fatherName": "Kareem K",
+      "fees": {
+        "currentSemester": 3,
+        "currentSemesterDue": 15000,
+        "currentSemesterFee": 35000,
+        "currentSemesterPaid": 20000,
+        "outstandingBalance": 190000,
+        "totalCourseFee": 280000,
+        "totalPaid": 90000
+      },
+      "gender": "Male",
+      "motherName": "Safiya K",
+      "parentContact": "DEMO-PARENT-009",
+      "paymentHistory": [
+        {
+          "amount": 35000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0030",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0030"
+        },
+        {
+          "amount": 35000,
+          "date": "2025-11-10",
+          "receiptId": "DEMO-RCP-0031",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0031"
+        },
+        {
+          "amount": 20000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0032",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0032"
+        }
+      ],
+      "phone": "DEMO-PHONE-009",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 35000,
+          "paid": 35000,
+          "semester": 2
+        },
+        {
+          "due": 15000,
+          "fee": 35000,
+          "paid": 20000,
+          "semester": 3
+        },
+        {
+          "due": 35000,
+          "fee": 35000,
+          "paid": 0,
+          "semester": 4
+        },
+        {
+          "due": 35000,
+          "fee": 35000,
+          "paid": 0,
+          "semester": 5
+        },
+        {
+          "due": 35000,
+          "fee": 35000,
+          "paid": 0,
+          "semester": 6
+        },
+        {
+          "due": 35000,
+          "fee": 35000,
+          "paid": 0,
+          "semester": 7
+        },
+        {
+          "due": 35000,
+          "fee": 35000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Data Structures",
+        "Database Systems",
+        "Digital Electronics",
+        "Python Programming",
+        "Computer Organization"
+      ]
+    },
+    "studentId": "MG2026009",
+    "username": "MG2026009"
+  },
+  {
+    "course": "BBA",
+    "currentSemester": 7,
+    "fullName": "Fathima Nasrin",
+    "passwordHash": "scrypt$XOY-15UQQ0AQ40SK3hOEbQ$yDnH4MVgc-0RRahRJAkdJlXJF12b5_-ij1yFrbolh-JVPsnBso8RqCsbm0NWe7JToMreIp1CrqOYKUwo_Yg1IQ",
+    "record": {
+      "address": "Demo House, Punnapra South, Alappuzha, Kerala",
+      "admissionYear": 2023,
+      "courseDurationYears": 4,
+      "dateOfBirth": "2006-03-25",
+      "email": "mg2026010@example.com",
+      "fatherName": "Nasir P",
+      "fees": {
+        "currentSemester": 7,
+        "currentSemesterDue": 15000,
+        "currentSemesterFee": 25000,
+        "currentSemesterPaid": 10000,
+        "outstandingBalance": 40000,
+        "totalCourseFee": 200000,
+        "totalPaid": 160000
+      },
+      "gender": "Female",
+      "motherName": "Rasiya P",
+      "parentContact": "DEMO-PARENT-010",
+      "paymentHistory": [
+        {
+          "amount": 25000,
+          "date": "2023-06-10",
+          "receiptId": "DEMO-RCP-0033",
+          "semester": 1,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0033"
+        },
+        {
+          "amount": 25000,
+          "date": "2023-11-10",
+          "receiptId": "DEMO-RCP-0034",
+          "semester": 2,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0034"
+        },
+        {
+          "amount": 25000,
+          "date": "2024-06-10",
+          "receiptId": "DEMO-RCP-0035",
+          "semester": 3,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0035"
+        },
+        {
+          "amount": 25000,
+          "date": "2024-11-10",
+          "receiptId": "DEMO-RCP-0036",
+          "semester": 4,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0036"
+        },
+        {
+          "amount": 25000,
+          "date": "2025-06-10",
+          "receiptId": "DEMO-RCP-0037",
+          "semester": 5,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0037"
+        },
+        {
+          "amount": 25000,
+          "date": "2025-11-10",
+          "receiptId": "DEMO-RCP-0038",
+          "semester": 6,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0038"
+        },
+        {
+          "amount": 10000,
+          "date": "2026-09-10",
+          "receiptId": "DEMO-RCP-0039",
+          "semester": 7,
+          "status": "DEMO PAID",
+          "transactionId": "DEMO-TXN-0039"
+        }
+      ],
+      "phone": "DEMO-PHONE-010",
+      "profilePhoto": null,
+      "semesterFees": [
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 1
+        },
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 2
+        },
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 3
+        },
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 4
+        },
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 5
+        },
+        {
+          "due": 0,
+          "fee": 25000,
+          "paid": 25000,
+          "semester": 6
+        },
+        {
+          "due": 15000,
+          "fee": 25000,
+          "paid": 10000,
+          "semester": 7
+        },
+        {
+          "due": 25000,
+          "fee": 25000,
+          "paid": 0,
+          "semester": 8
+        }
+      ],
+      "subjects": [
+        "Human Resource Management",
+        "Marketing Management",
+        "Financial Management",
+        "Entrepreneurship",
+        "Business Research"
+      ]
+    },
+    "studentId": "MG2026010",
+    "username": "MG2026010"
+  }
+]
