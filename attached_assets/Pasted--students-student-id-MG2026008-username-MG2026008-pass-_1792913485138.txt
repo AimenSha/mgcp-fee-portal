@@ -1,0 +1,260 @@
+
+{
+  "students": [
+    {
+      "student_id": "MG2026008",
+      "username": "MG2026008",
+      "password": "Neha@2608",
+      "full_name": "Neha Joseph",
+      "date_of_birth": "2006-12-06",
+      "gender": "Female",
+      "phone": "DEMO-PHONE-008",
+      "email": "mg2026008@example.com",
+      "address": "Demo House, Kalavoor, Alappuzha, Kerala",
+      "father_name": "Joseph Mathew",
+      "mother_name": "Susan Joseph",
+      "parent_contact": "DEMO-PARENT-008",
+      "course": "B.Com",
+      "admission_year": 2024,
+      "current_semester": 5,
+      "course_duration_years": 4,
+      "subjects": [
+        "Corporate Accounting",
+        "Business Law",
+        "Banking and Insurance",
+        "Business Statistics",
+        "Marketing Management"
+      ],
+      "fees": {
+        "total_course_fee": 160000,
+        "total_paid": 85000,
+        "outstanding_balance": 75000,
+        "current_semester_fee": 20000,
+        "current_semester_paid": 5000,
+        "current_semester_due": 15000
+      },
+      "semester_fees": [
+        {"semester": 1, "fee": 20000, "paid": 20000, "due": 0},
+        {"semester": 2, "fee": 20000, "paid": 20000, "due": 0},
+        {"semester": 3, "fee": 20000, "paid": 20000, "due": 0},
+        {"semester": 4, "fee": 20000, "paid": 20000, "due": 0},
+        {"semester": 5, "fee": 20000, "paid": 5000, "due": 15000},
+        {"semester": 6, "fee": 20000, "paid": 0, "due": 20000},
+        {"semester": 7, "fee": 20000, "paid": 0, "due": 20000},
+        {"semester": 8, "fee": 20000, "paid": 0, "due": 20000}
+      ],
+      "payment_history": [
+        {
+          "transaction_id": "DEMO-TXN-0025",
+          "receipt_id": "DEMO-RCP-0025",
+          "date": "2024-06-10",
+          "semester": 1,
+          "amount": 20000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0026",
+          "receipt_id": "DEMO-RCP-0026",
+          "date": "2024-11-10",
+          "semester": 2,
+          "amount": 20000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0027",
+          "receipt_id": "DEMO-RCP-0027",
+          "date": "2025-06-10",
+          "semester": 3,
+          "amount": 20000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0028",
+          "receipt_id": "DEMO-RCP-0028",
+          "date": "2025-11-10",
+          "semester": 4,
+          "amount": 20000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0029",
+          "receipt_id": "DEMO-RCP-0029",
+          "date": "2026-09-10",
+          "semester": 5,
+          "amount": 5000,
+          "status": "Demo Successful"
+        }
+      ]
+    },
+    {
+      "student_id": "MG2026009",
+      "username": "MG2026009",
+      "password": "Farhan@2609",
+      "full_name": "Farhan K",
+      "date_of_birth": "2007-07-11",
+      "gender": "Male",
+      "phone": "DEMO-PHONE-009",
+      "email": "mg2026009@example.com",
+      "address": "Demo House, Ambalappuzha, Alappuzha, Kerala",
+      "father_name": "Kareem K",
+      "mother_name": "Safiya K",
+      "parent_contact": "DEMO-PARENT-009",
+      "course": "B.Sc Computer Science",
+      "admission_year": 2025,
+      "current_semester": 3,
+      "course_duration_years": 4,
+      "subjects": [
+        "Data Structures",
+        "Database Systems",
+        "Digital Electronics",
+        "Python Programming",
+        "Computer Organization"
+      ],
+      "fees": {
+        "total_course_fee": 280000,
+        "total_paid": 90000,
+        "outstanding_balance": 190000,
+        "current_semester_fee": 35000,
+        "current_semester_paid": 20000,
+        "current_semester_due": 15000
+      },
+      "semester_fees": [
+        {"semester": 1, "fee": 35000, "paid": 35000, "due": 0},
+        {"semester": 2, "fee": 35000, "paid": 35000, "due": 0},
+        {"semester": 3, "fee": 35000, "paid": 20000, "due": 15000},
+        {"semester": 4, "fee": 35000, "paid": 0, "due": 35000},
+        {"semester": 5, "fee": 35000, "paid": 0, "due": 35000},
+        {"semester": 6, "fee": 35000, "paid": 0, "due": 35000},
+        {"semester": 7, "fee": 35000, "paid": 0, "due": 35000},
+        {"semester": 8, "fee": 35000, "paid": 0, "due": 35000}
+      ],
+      "payment_history": [
+        {
+          "transaction_id": "DEMO-TXN-0030",
+          "receipt_id": "DEMO-RCP-0030",
+          "date": "2025-06-10",
+          "semester": 1,
+          "amount": 35000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0031",
+          "receipt_id": "DEMO-RCP-0031",
+          "date": "2025-11-10",
+          "semester": 2,
+          "amount": 35000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0032",
+          "receipt_id": "DEMO-RCP-0032",
+          "date": "2026-09-10",
+          "semester": 3,
+          "amount": 20000,
+          "status": "Demo Successful"
+        }
+      ]
+    },
+    {
+      "student_id": "MG2026010",
+      "username": "MG2026010",
+      "password": "Fathima@2610",
+      "full_name": "Fathima Nasrin",
+      "date_of_birth": "2006-03-25",
+      "gender": "Female",
+      "phone": "DEMO-PHONE-010",
+      "email": "mg2026010@example.com",
+      "address": "Demo House, Punnapra South, Alappuzha, Kerala",
+      "father_name": "Nasir P",
+      "mother_name": "Rasiya P",
+      "parent_contact": "DEMO-PARENT-010",
+      "course": "BBA",
+      "admission_year": 2023,
+      "current_semester": 7,
+      "course_duration_years": 4,
+      "subjects": [
+        "Human Resource Management",
+        "Marketing Management",
+        "Financial Management",
+        "Entrepreneurship",
+        "Business Research"
+      ],
+      "fees": {
+        "total_course_fee": 200000,
+        "total_paid": 160000,
+        "outstanding_balance": 40000,
+        "current_semester_fee": 25000,
+        "current_semester_paid": 10000,
+        "current_semester_due": 15000
+      },
+      "semester_fees": [
+        {"semester": 1, "fee": 25000, "paid": 25000, "due": 0},
+        {"semester": 2, "fee": 25000, "paid": 25000, "due": 0},
+        {"semester": 3, "fee": 25000, "paid": 25000, "due": 0},
+        {"semester": 4, "fee": 25000, "paid": 25000, "due": 0},
+        {"semester": 5, "fee": 25000, "paid": 25000, "due": 0},
+        {"semester": 6, "fee": 25000, "paid": 25000, "due": 0},
+        {"semester": 7, "fee": 25000, "paid": 10000, "due": 15000},
+        {"semester": 8, "fee": 25000, "paid": 0, "due": 25000}
+      ],
+      "payment_history": [
+        {
+          "transaction_id": "DEMO-TXN-0033",
+          "receipt_id": "DEMO-RCP-0033",
+          "date": "2023-06-10",
+          "semester": 1,
+          "amount": 25000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0034",
+          "receipt_id": "DEMO-RCP-0034",
+          "date": "2023-11-10",
+          "semester": 2,
+          "amount": 25000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0035",
+          "receipt_id": "DEMO-RCP-0035",
+          "date": "2024-06-10",
+          "semester": 3,
+          "amount": 25000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0036",
+          "receipt_id": "DEMO-RCP-0036",
+          "date": "2024-11-10",
+          "semester": 4,
+          "amount": 25000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0037",
+          "receipt_id": "DEMO-RCP-0037",
+          "date": "2025-06-10",
+          "semester": 5,
+          "amount": 25000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0038",
+          "receipt_id": "DEMO-RCP-0038",
+          "date": "2025-11-10",
+          "semester": 6,
+          "amount": 25000,
+          "status": "Demo Successful"
+        },
+        {
+          "transaction_id": "DEMO-TXN-0039",
+          "receipt_id": "DEMO-RCP-0039",
+          "date": "2026-09-10",
+          "semester": 7,
+          "amount": 10000,
+          "status": "Demo Successful"
+        }
+      ]
+    }
+  ]
+}
